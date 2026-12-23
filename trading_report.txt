@@ -40,3 +40,15 @@
 🚀 *New Signals Entered:*
 • *TSLA* (US_EQUITY) | PAPER_LEDGER | Prob `0.56` | Entry `393.01` | TP `437.81` | SL `366.13`
 2026-12-23 17:42:41,105 [INFO] === CYCLE COMPLETE ===
+2026-12-23 22:30:20,352 [INFO] [ALPACA] Connected. Paper Buying Power: $400,000.00
+2026-12-23 22:30:21,208 [INFO] [MEGABULL] Loaded 6925 tokens.
+2026-12-23 22:30:21,826 [INFO] === GLOBAL QUANT SCAN STARTED (2026-12-24 04:00 IST) | 51 Assets ===
+2026-12-23 22:30:30,148 [INFO] [ML] Model retrained on 5843 global bars and saved to model.joblib.
+
+🤖 *GLOBAL QUANT ENGINE REPORT*
+🕒 2026-12-24 04:00 IST
+🌐 Assets Scanned: `51` | Open: `2`
+💰 Closed Trades: `1` | Cumulative PnL: `-804.30`
+
+ℹ️ *No new high-confidence entries this cycle.*
+2026-12-23 22:30:30,677 [INFO] === CYCLE COMPLETE ===
