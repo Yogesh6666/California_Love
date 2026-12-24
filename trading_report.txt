@@ -88,3 +88,16 @@
 
 ℹ️ *No new high-confidence entries this cycle.*
 2026-12-24 16:59:45,845 [INFO] === CYCLE COMPLETE ===
+2026-12-24 21:54:04,086 [INFO] [ALPACA] Connected. Paper Buying Power: $400,000.00
+2026-12-24 21:54:12,602 [WARNING] [MEGABULL] Instrument load skipped: HTTPSConnectionPool(host='api.megabull.in', port=443): Read timed out. (read timeout=8)
+2026-12-24 21:54:12,747 [INFO] === GLOBAL QUANT SCAN STARTED (2026-12-25 03:24 IST) | 51 Assets ===
+2026-12-24 21:54:12,844 [WARNING] Crumb fetch rate-limited (HTTP 429), continuing without crumb
+2026-12-24 21:54:19,415 [INFO] [ML] Model retrained on 5846 global bars and saved to model.joblib.
+
+🤖 *GLOBAL QUANT ENGINE REPORT*
+🕒 2026-12-25 03:24 IST
+🌐 Assets Scanned: `51` | Open: `2`
+💰 Closed Trades: `1` | Cumulative PnL: `-804.30`
+
+ℹ️ *No new high-confidence entries this cycle.*
+2026-12-24 21:54:20,145 [INFO] === CYCLE COMPLETE ===
