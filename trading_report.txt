@@ -138,3 +138,17 @@
 
 ℹ️ *No new high-confidence entries this cycle.*
 2026-12-25 16:44:46,264 [INFO] === CYCLE COMPLETE ===
+2026-12-25 21:48:26,531 [INFO] [ALPACA] Connected. Paper Buying Power: $400,000.00
+2026-12-25 21:48:27,358 [INFO] [MEGABULL] Loaded 7069 tokens.
+2026-12-25 21:48:27,411 [INFO] === GLOBAL QUANT SCAN STARTED (2026-12-26 03:18 IST) | 46 Assets ===
+2026-12-25 21:48:34,304 [INFO] [ML] Model retrained on 5324 global bars and saved to model.joblib.
+
+🤖 *GLOBAL QUANT ENGINE REPORT*
+🕒 2026-12-26 03:18 IST
+🌐 Assets Scanned: `46` | Open: `5`
+💰 Closed Trades: `1` | Cumulative PnL: `-804.30`
+
+🚀 *New Signals Entered:*
+• *USDCHF=X* (FOREX) | PAPER_LEDGER | Prob `0.54` | Entry `0.86` | TP `0.88` | SL `0.85`
+• *^N225* (INDEX) | PAPER_LEDGER | Prob `0.54` | Entry `60615.39` | TP `63711.22` | SL `58757.89`
+2026-12-25 21:48:34,800 [INFO] === CYCLE COMPLETE ===
