@@ -286,3 +286,18 @@
 🚀 *New Signals Entered:*
 • *TECHM.NS* (INDIAN_EQUITY) | PAPER_LEDGER | Prob `0.65` | Entry `899.40` | TP `967.82` | SL `858.35`
 2026-12-28 08:39:57,060 [INFO] === CYCLE COMPLETE ===
+2026-12-28 19:41:44,546 [INFO] [ALPACA] Connected. Paper Buying Power: $400,000.00
+2026-12-28 19:41:45,550 [INFO] [MEGABULL] Loaded 7069 tokens.
+2026-12-28 19:41:46,065 [INFO] === GLOBAL QUANT SCAN STARTED (2026-12-29 01:11 IST) | 51 Assets ===
+2026-12-28 19:41:54,459 [INFO] [ML] Model retrained on 5789 global bars and saved to model.joblib.
+
+🤖 *GLOBAL QUANT ENGINE REPORT*
+🕒 2026-12-29 01:11 IST
+🌐 Assets Scanned: `51` | Open: `5`
+💰 Closed Trades: `2` | Cumulative PnL: `-1829.49`
+
+✅ *Closed This Cycle:*
+• SL_HIT: NG=F | PnL: -1025.19
+
+ℹ️ *No new high-confidence entries this cycle.*
+2026-12-28 19:41:54,904 [INFO] === CYCLE COMPLETE ===
