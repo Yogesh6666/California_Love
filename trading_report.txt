@@ -376,3 +376,15 @@
 🚀 *New Signals Entered:*
 • *HDFCBANK.NS* (INDIAN_EQUITY) | PAPER_LEDGER | Prob `0.57` | Entry `831.80` | TP `871.21` | SL `808.15`
 2026-12-30 12:31:18,721 [INFO] === CYCLE COMPLETE ===
+2026-12-30 20:00:48,795 [INFO] [ALPACA] Connected. Paper Buying Power: $400,000.00
+2026-12-30 20:00:50,090 [INFO] [MEGABULL] Loaded 6388 tokens.
+2026-12-30 20:00:50,646 [INFO] === GLOBAL QUANT SCAN STARTED (2026-12-31 01:30 IST) | 51 Assets ===
+2026-12-30 20:00:58,809 [INFO] [ML] Model retrained on 5832 global bars and saved to model.joblib.
+
+🤖 *GLOBAL QUANT ENGINE REPORT*
+🕒 2026-12-31 01:30 IST
+🌐 Assets Scanned: `51` | Open: `8`
+💰 Closed Trades: `2` | Cumulative PnL: `-1829.49`
+
+ℹ️ *No new high-confidence entries this cycle.*
+2026-12-30 20:01:00,760 [INFO] === CYCLE COMPLETE ===
