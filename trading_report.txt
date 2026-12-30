@@ -351,3 +351,15 @@
 🚀 *New Signals Entered:*
 • *GBPUSD=X* (FOREX) | PAPER_LEDGER | Prob `0.54` | Entry `1.27` | TP `1.29` | SL `1.26`
 2026-12-29 23:51:19,082 [INFO] === CYCLE COMPLETE ===
+2026-12-30 04:41:29,181 [INFO] [ALPACA] Connected. Paper Buying Power: $400,000.00
+2026-12-30 04:41:30,218 [INFO] [MEGABULL] Loaded 6388 tokens.
+2026-12-30 04:41:30,668 [INFO] === GLOBAL QUANT SCAN STARTED (2026-12-30 10:11 IST) | 51 Assets ===
+2026-12-30 04:41:38,793 [INFO] [ML] Model retrained on 5831 global bars and saved to model.joblib.
+
+🤖 *GLOBAL QUANT ENGINE REPORT*
+🕒 2026-12-30 10:11 IST
+🌐 Assets Scanned: `51` | Open: `7`
+💰 Closed Trades: `2` | Cumulative PnL: `-1829.49`
+
+ℹ️ *No new high-confidence entries this cycle.*
+2026-12-30 04:41:39,941 [INFO] === CYCLE COMPLETE ===
