@@ -427,3 +427,17 @@
 🚀 *New Signals Entered:*
 • *BAJAJ-AUTO.NS* (INDIAN_EQUITY) | PAPER_LEDGER | Prob `0.54` | Entry `10840.00` | TP `11442.68` | SL `10478.39`
 2026-12-31 16:37:36,993 [INFO] === CYCLE COMPLETE ===
+2026-12-31 22:28:12,859 [INFO] [ALPACA] Connected. Paper Buying Power: $400,000.00
+2026-12-31 22:28:14,176 [INFO] [MEGABULL] Loaded 6672 tokens.
+2026-12-31 22:28:14,599 [INFO] === GLOBAL QUANT SCAN STARTED (2027-01-01 03:58 IST) | 50 Assets ===
+2026-12-31 22:28:21,480 [INFO] [ML] Model retrained on 5767 global bars and saved to model.joblib.
+
+🤖 *GLOBAL QUANT ENGINE REPORT*
+🕒 2027-01-01 03:58 IST
+🌐 Assets Scanned: `50` | Open: `13`
+💰 Closed Trades: `2` | Cumulative PnL: `-1829.49`
+
+🚀 *New Signals Entered:*
+• *ETH-USD* (CRYPTO) | ALPACA_CRYPTO | Prob `0.56` | Entry `1603.07` | TP `1789.58` | SL `1491.17`
+• *^NSEI* (INDEX) | PAPER_LEDGER | Prob `0.55` | Entry `25078.65` | TP `25795.55` | SL `24648.51`
+2026-12-31 22:28:22,316 [INFO] === CYCLE COMPLETE ===
