@@ -400,3 +400,17 @@
 
 ℹ️ *No new high-confidence entries this cycle.*
 2026-12-31 01:13:02,109 [INFO] === CYCLE COMPLETE ===
+2026-12-31 08:15:55,143 [INFO] [ALPACA] Connected. Paper Buying Power: $400,000.00
+2026-12-31 08:15:56,434 [INFO] [MEGABULL] Loaded 6672 tokens.
+2026-12-31 08:15:56,867 [INFO] === GLOBAL QUANT SCAN STARTED (2026-12-31 13:45 IST) | 50 Assets ===
+2026-12-31 08:16:08,443 [INFO] [ML] Model retrained on 5779 global bars and saved to model.joblib.
+
+🤖 *GLOBAL QUANT ENGINE REPORT*
+🕒 2026-12-31 13:45 IST
+🌐 Assets Scanned: `50` | Open: `10`
+💰 Closed Trades: `2` | Cumulative PnL: `-1829.49`
+
+🚀 *New Signals Entered:*
+• *BSE.NS* (INDIAN_EQUITY) | PAPER_LEDGER | Prob `0.54` | Entry `4114.00` | TP `4467.93` | SL `3901.64`
+• *TATACONSUM.NS* (INDIAN_EQUITY) | PAPER_LEDGER | Prob `0.57` | Entry `1084.50` | TP `1165.86` | SL `1035.69`
+2026-12-31 08:16:10,887 [INFO] === CYCLE COMPLETE ===
