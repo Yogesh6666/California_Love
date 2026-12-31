@@ -414,3 +414,16 @@
 • *BSE.NS* (INDIAN_EQUITY) | PAPER_LEDGER | Prob `0.54` | Entry `4114.00` | TP `4467.93` | SL `3901.64`
 • *TATACONSUM.NS* (INDIAN_EQUITY) | PAPER_LEDGER | Prob `0.57` | Entry `1084.50` | TP `1165.86` | SL `1035.69`
 2026-12-31 08:16:10,887 [INFO] === CYCLE COMPLETE ===
+2026-12-31 16:37:22,424 [INFO] [ALPACA] Connected. Paper Buying Power: $400,000.00
+2026-12-31 16:37:23,520 [INFO] [MEGABULL] Loaded 6672 tokens.
+2026-12-31 16:37:24,305 [INFO] === GLOBAL QUANT SCAN STARTED (2026-12-31 22:07 IST) | 50 Assets ===
+2026-12-31 16:37:35,574 [INFO] [ML] Model retrained on 5788 global bars and saved to model.joblib.
+
+🤖 *GLOBAL QUANT ENGINE REPORT*
+🕒 2026-12-31 22:07 IST
+🌐 Assets Scanned: `50` | Open: `11`
+💰 Closed Trades: `2` | Cumulative PnL: `-1829.49`
+
+🚀 *New Signals Entered:*
+• *BAJAJ-AUTO.NS* (INDIAN_EQUITY) | PAPER_LEDGER | Prob `0.54` | Entry `10840.00` | TP `11442.68` | SL `10478.39`
+2026-12-31 16:37:36,993 [INFO] === CYCLE COMPLETE ===
