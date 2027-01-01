@@ -469,3 +469,15 @@
 • *HG=F* (COMMODITY) | PAPER_LEDGER | Prob `0.56` | Entry `5.98` | TP `6.33` | SL `5.77`
 • *PL=F* (COMMODITY) | PAPER_LEDGER | Prob `0.57` | Entry `1465.40` | TP `1549.74` | SL `1414.80`
 2027-01-01 11:37:52,609 [INFO] === CYCLE COMPLETE ===
+2027-01-01 19:22:08,873 [INFO] [ALPACA] Connected. Paper Buying Power: $367,977.80
+2027-01-01 19:22:09,905 [INFO] [MEGABULL] Loaded 6135 tokens.
+2027-01-01 19:22:10,715 [INFO] === GLOBAL QUANT SCAN STARTED (2027-01-02 00:52 IST) | 51 Assets ===
+2027-01-01 19:22:21,839 [INFO] [ML] Model retrained on 5864 global bars and saved to model.joblib.
+
+🤖 *GLOBAL QUANT ENGINE REPORT*
+🕒 2027-01-02 00:52 IST
+🌐 Assets Scanned: `51` | Open: `16`
+💰 Closed Trades: `2` | Cumulative PnL: `-1829.49`
+
+ℹ️ *No new high-confidence entries this cycle.*
+2027-01-01 19:22:22,514 [INFO] === CYCLE COMPLETE ===
