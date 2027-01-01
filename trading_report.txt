@@ -454,3 +454,18 @@
 🚀 *New Signals Entered:*
 • *USDINR=X* (FOREX) | PAPER_LEDGER | Prob `0.54` | Entry `93.68` | TP `94.98` | SL `92.90`
 2027-01-01 03:02:36,649 [INFO] === CYCLE COMPLETE ===
+2027-01-01 11:37:43,501 [INFO] [ALPACA] Connected. Paper Buying Power: $367,977.80
+2027-01-01 11:37:44,806 [INFO] [MEGABULL] Loaded 6135 tokens.
+2027-01-01 11:37:45,004 [INFO] === GLOBAL QUANT SCAN STARTED (2027-01-01 17:07 IST) | 51 Assets ===
+2027-01-01 11:37:45,077 [WARNING] Crumb fetch rate-limited (HTTP 429), continuing without crumb
+2027-01-01 11:37:51,866 [INFO] [ML] Model retrained on 5877 global bars and saved to model.joblib.
+
+🤖 *GLOBAL QUANT ENGINE REPORT*
+🕒 2027-01-01 17:07 IST
+🌐 Assets Scanned: `51` | Open: `16`
+💰 Closed Trades: `2` | Cumulative PnL: `-1829.49`
+
+🚀 *New Signals Entered:*
+• *HG=F* (COMMODITY) | PAPER_LEDGER | Prob `0.56` | Entry `5.98` | TP `6.33` | SL `5.77`
+• *PL=F* (COMMODITY) | PAPER_LEDGER | Prob `0.57` | Entry `1465.40` | TP `1549.74` | SL `1414.80`
+2027-01-01 11:37:52,609 [INFO] === CYCLE COMPLETE ===
